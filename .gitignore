@@ -1,6 +1,10 @@
-data/
+data/**
+!data/**/
+!data/**/source.txt
 figures/
 *.mat
 *.zip
 __pycache__/
 .ipynb_checkpoints/
+.vscode/
+
